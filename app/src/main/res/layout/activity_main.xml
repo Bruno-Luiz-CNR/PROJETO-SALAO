@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/imgtelprin">
+
+    <!-- CARD INICIAL -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardInicial"
+        android:layout_width="291dp"
+        android:layout_height="291dp"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:visibility="visible"
+        app:cardBackgroundColor="#26FFFFFF"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnAcessar"
+                android:layout_width="224dp"
+                android:layout_height="50dp"
+                android:backgroundTint="?attr/colorPrimary"
+                android:text="Acessar"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnRegistrar"
+                android:layout_width="224dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="?attr/colorPrimary"
+                android:text="Registrar"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="18sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- CARD LOGIN -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardLogin"
+        android:layout_width="238dp"
+        android:layout_height="238dp"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:elevation="10dp"
+        android:padding="10dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#26FFFFFF"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/textlogin"
+                style="@style/EditTextCard"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Telefone"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <EditText
+                android:id="@+id/textSenha"
+                style="@style/EditTextCard"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:hint="Senha"
+                android:inputType="textPassword"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <Button
+                android:id="@+id/btnEntrar"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="?attr/colorPrimary"
+                android:text="Entrar"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="18sp" />
+
+            <com.google.android.gms.common.SignInButton
+                android:id="@+id/btnGoogle"
+                android:layout_width="154dp"
+                android:layout_height="55dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                app:layout_constraintBottom_toBottomOf="@+id/view7"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnEntrar"
+                tools:ignore="MissingConstraints" />
+
+            <TextView
+                android:id="@+id/textResetSenha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="Esqueci minha senha"
+                android:textColor="?attr/colorOnSurface" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- CARD REGISTRO -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardRegistro"
+        android:layout_width="238dp"
+        android:layout_height="400dp"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#26FFFFFF"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/textInputTelefone"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Telefone"
+                android:maxLength="11"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <EditText
+                android:id="@+id/textInpCadNomeEmpresa"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Nome da Empresa"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface"
+                tools:ignore="DuplicateIds" />
+
+            <EditText
+                android:id="@+id/textInpEmail"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="E-mail"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <EditText
+                android:id="@+id/txtCadNome"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Nome"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <EditText
+                android:id="@+id/textInputSenha"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Senha"
+                android:inputType="textPassword"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSalvarRegistro"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:text="Salvar"
+                    android:textColor="?attr/colorOnPrimary" />
+
+                <Button
+                    android:id="@+id/btnCancelarRegistro"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:text="Cancelar"
+                    android:textColor="?attr/colorOnPrimary" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textCadEmpresa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="5dp"
+                android:gravity="right"
+                android:text="Cadastrar Empresa"
+                android:textColor="?attr/colorOnSurface" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- CARD REGISTRO EMPRESA -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/telaCadEmpresa"
+        android:layout_width="238dp"
+        android:layout_height="220dp"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#26FFFFFF"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/textInpNomeEmpresa"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Nome da Empresa"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <EditText
+                android:id="@+id/txtNome"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="CNPJ"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSalvarEmp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:text="Salvar"
+                    android:textColor="?attr/colorOnPrimary"
+                    tools:ignore="DuplicateIds" />
+
+                <Button
+                    android:id="@+id/btnCancelarRegistroEmpresa"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:text="Cancelar"
+                    android:textColor="?attr/colorOnPrimary" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- PERDI A SENHA -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/telaLostPwd"
+        android:layout_width="238dp"
+        android:layout_height="220dp"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#26FFFFFF"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/recTelefone"
+                style="@style/EditTextCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Telefone"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurface" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnRec"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:text="Recuperar"
+                    android:textColor="?attr/colorOnPrimary" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</FrameLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "213209755852",
+    "project_id": "salao-brutha",
+    "storage_bucket": "salao-brutha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213209755852:android:ed4e4d1f73534b27291269",
+        "android_client_info": {
+          "package_name": "com.brutha.salao"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "213209755852-pv54as6747jq5ljslk3l30v0ofj7l69e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.brutha.salao",
+            "certificate_hash": "60379b96f934e30fb541d0e7f13d644f91ea2bef"
+          }
+        },
+        {
+          "client_id": "213209755852-fha8prevtr496ovlq6abqocvms9r4p97.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoiHGgEboNkK4TiNsUL3Piy-3-EvfxEJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "213209755852-fha8prevtr496ovlq6abqocvms9r4p97.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

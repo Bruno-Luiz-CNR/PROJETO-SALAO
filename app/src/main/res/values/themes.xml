@@ -1,0 +1,60 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Theme -->
+    <style name="Theme.Salao" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <item name="android:colorBackground">@color/background</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+
+        <item name="colorOnSurface">@color/on_surface</item>
+
+        <item name="colorError">@color/error</item>
+
+        <item name="android:statusBarColor">@color/primary_variant</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+    </style>
+
+    <!-- Login Theme -->
+    <style name="Theme.Salao.Login" parent="Theme.Salao">
+        <item name="android:colorBackground">@color/login_background</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="Widget.Salao.CardView"
+        parent="Widget.Material3.CardView.Elevated">
+
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+
+    </style>
+
+    <!-- TextInput -->
+    <style name="Widget.Salao.TextInputLayout"
+        parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <item name="boxStrokeColor">@color/primary_variant</item>
+        <item name="hintTextColor">@color/primary_variant</item>
+
+    </style>
+
+    <!-- FAB -->
+    <style name="Widget.Salao.FAB"
+        parent="Widget.Material3.FloatingActionButton.Primary">
+
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="tint">@color/on_secondary</item>
+
+    </style>
+
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feminine Beauty Salon Palette - Rose Pastel / Lavender -->
+    <!-- Background -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFFEFBFF</color>
+    <!-- Surface (cards, dialogs) -->
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF5F0FF</color>
+    <!-- Primary color (Buttons, active states) - Soft Rose -->
+    <color name="primary">#FFE1BEE7</color>
+    <color name="primary_variant">#FFC9A0DC</color>
+    <!-- Secondary color - Soft Lavender -->
+    <color name="secondary">#FFB39DDB</color>
+    <color name="secondary_variant">#FF8568CC</color>
+    <!-- Accent - Soft Pink for highlights -->
+    <color name="accent">#FFF8BBD9</color>
+    <!-- Text colors -->
+    <color name="on_primary">#FF4A148C</color>
+    <color name="on_secondary">#FF311B92</color>
+    <color name="on_background">#FF424242</color>
+    <color name="on_surface">#FF424242</color>
+    <!-- Error -->
+    <color name="error">#FFD32F2F</color>
+    <!-- Additional colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_background_translucent">#33FFFFFF</color>
+    <color name="placeholder_text">#FFAAAAAA</color>
+    <color name="login_background">#FFF3E5F5</color>
+    <color name="login_text">#FF4A148C</color>
+    <color name="divider">#FFD1C4E9</color>
+    <color name="success">#FF81C784</color>
+    <color name="warning">#FFFFCC80</color>
+</resources>

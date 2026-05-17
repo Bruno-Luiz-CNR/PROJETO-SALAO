@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/btnAgenda"
+            android:icon="@drawable/agenda"
+            android:title="Minha Agenda" />
+        <item
+            android:id="@+id/btnPromocao"
+            android:icon="@drawable/promocao"
+            android:title="Promoções" />
+    </group>
+
+    <item android:title="Administração">
+        <menu>
+            <item
+                android:id="@+id/btnCadastro"
+                android:icon="@drawable/cadastro"
+                android:title="Gerenciar Serviços" />
+            <item
+                android:id="@+id/btnConfigAdm"
+                android:icon="@drawable/config"
+                android:title="Painel de Controle" />
+        </menu>
+    </item>
+</menu>

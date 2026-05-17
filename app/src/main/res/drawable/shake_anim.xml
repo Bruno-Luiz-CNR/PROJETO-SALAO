@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/cycle_interpolator">
+    <!--
+    Define uma animação de 'shake' (tremer).
+    O cycle_interpolator faz com que a animação (rotação e translação)
+    se repita com um movimento suave de ida e volta, simulando um tremor.
+    -->
+    <translate
+        android:fromXDelta="0%p"
+        android:toXDelta="2%p"
+        android:duration="100"
+        android:repeatMode="reverse"
+        android:repeatCount="5" />
+
+    <rotate
+        android:fromDegrees="0"
+        android:toDegrees="1.5"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="100"
+        android:repeatMode="reverse"
+        android:repeatCount="5" />
+</set>
