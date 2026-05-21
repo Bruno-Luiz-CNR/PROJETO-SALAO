@@ -1,34 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Feminine Beauty Salon Palette - Rose Pastel / Lavender -->
-    <!-- Background -->
+    <!-- Sophisticated & Modern Feminine Beauty Salon Palette -->
+    <!-- Rose Dusty / Mauve / Lilac Premium -->
+    
+    <!-- Neutrals -->
     <color name="white">#FFFFFFFF</color>
-    <color name="background">#FFFEFBFF</color>
-    <!-- Surface (cards, dialogs) -->
+    <color name="black">#FF1A1A1A</color>
+    
+    <!-- Background & Surfaces -->
+    <color name="background">#FFFAF8FC</color>
     <color name="surface">#FFFFFFFF</color>
-    <color name="surface_variant">#FFF5F0FF</color>
-    <!-- Primary color (Buttons, active states) - Soft Rose -->
-    <color name="primary">#FFE1BEE7</color>
-    <color name="primary_variant">#FFC9A0DC</color>
-    <!-- Secondary color - Soft Lavender -->
-    <color name="secondary">#FFB39DDB</color>
-    <color name="secondary_variant">#FF8568CC</color>
-    <!-- Accent - Soft Pink for highlights -->
-    <color name="accent">#FFF8BBD9</color>
-    <!-- Text colors -->
-    <color name="on_primary">#FF4A148C</color>
-    <color name="on_secondary">#FF311B92</color>
-    <color name="on_background">#FF424242</color>
-    <color name="on_surface">#FF424242</color>
-    <!-- Error -->
-    <color name="error">#FFD32F2F</color>
-    <!-- Additional colors -->
+    <color name="surface_variant">#FFF3EFFA</color>
+    <color name="surface_dim">#FFEDE9F4</color>
+    
+    <!-- Primary Palette - Rose Dusty Refined -->
+    <color name="primary">#FFC78DB2</color>          <!-- Rose dusty refinado -->
+    <color name="primary_dark">#FFA0576E</color>    <!-- Rose mais profundo -->
+    <color name="primary_light">#FFD9A4C9</color>   <!-- Rose mais claro -->
+    <color name="on_primary">#FFFFFFFF</color>      <!-- Text on primary -->
+    
+    <!-- Secondary Palette - Mauve Sophisticated -->
+    <color name="secondary">#FF9B8BA8</color>        <!-- Mauve sofisticado -->
+    <color name="secondary_dark">#FF6F5C7F</color>   <!-- Mauve mais escuro -->
+    <color name="secondary_light">#FFBCADBE</color> <!-- Mauve mais claro -->
+    <color name="on_secondary">#FFFFFFFF</color>    <!-- Text on secondary -->
+    
+    <!-- Tertiary Palette - Lilac Premium -->
+    <color name="tertiary">#FFD4A5D4</color>         <!-- Lilac premium -->
+    <color name="tertiary_dark">#FFAD7EAD</color>    <!-- Lilac mais escuro -->
+    <color name="tertiary_light">#FFE0B5E0</color>   <!-- Lilac mais claro -->
+    <color name="on_tertiary">#FFFFFFFF</color>     <!-- Text on tertiary -->
+    
+    <!-- Accent & Highlights -->
+    <color name="accent">#FFE8C1E8</color>           <!-- Lavanda clara para highlights -->
+    <color name="accent_light">#FFF0D9F0</color>     <!-- Muito claro para backgrounds -->
+    
+    <!-- Text & Foreground -->
+    <color name="text_primary">#FF3D2D47</color>    <!-- Deep purple bem escuro -->
+    <color name="text_secondary">#FF6D5D7A</color>  <!-- Médio purple -->
+    <color name="text_tertiary">#FF9E8FB5</color>   <!-- Light purple -->
+    <color name="text_hint">#FFBFB0C9</color>       <!-- Placeholder/hint color -->
+    
+    <!-- On Colors -->
+    <color name="on_background">#FF3D2D47</color>
+    <color name="on_surface">#FF3D2D47</color>
+    <color name="on_surface_variant">#FF6D5D7A</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#FF4CAF50</color>         <!-- Confirmado (green soft) -->
+    <color name="success_light">#FFC8E6C9</color>   <!-- Success background -->
+    <color name="warning">#FFFF9800</color>         <!-- Pendente (orange soft) -->
+    <color name="warning_light">#FFFFE0B2</color>   <!-- Warning background -->
+    <color name="error">#FFFF5252</color>           <!-- Erro/Cancelado (red) -->
+    <color name="error_light">#FFFFCDD2</color>     <!-- Error background -->
+    <color name="info">#FF2196F3</color>            <!-- Info (blue) -->
+    <color name="info_light">#FFBBDEFB</color>      <!-- Info background -->
+    
+    <!-- Dividers & Borders -->
+    <color name="divider">#FFE8DFF2</color>         <!-- Muito claro -->
+    <color name="border">#FFD9CDE5</color>          <!-- Ligeiramente mais escuro -->
+    <color name="shadow">#FF000000</color>          <!-- Para elevations -->
+    
+    <!-- Semantic Colors -->
+    <color name="pending">#FFF57C00</color>         <!-- Pendente (orange) -->
+    <color name="confirmed">#FF388E3C</color>       <!-- Confirmado (green) -->
+    <color name="cancelled">#FF757575</color>       <!-- Cancelado (gray) -->
+    
+    <!-- Legacy Support (compatibility) -->
+    <color name="primary_variant">#FFA0576E</color>    <!-- Compatibility alias -->
+    <color name="secondary_variant">#FF6F5C7F</color>  <!-- Compatibility alias -->
     <color name="card_background">#FFFFFFFF</color>
-    <color name="card_background_translucent">#33FFFFFF</color>
-    <color name="placeholder_text">#FFAAAAAA</color>
-    <color name="login_background">#FFF3E5F5</color>
-    <color name="login_text">#FF4A148C</color>
-    <color name="divider">#FFD1C4E9</color>
-    <color name="success">#FF81C784</color>
-    <color name="warning">#FFFFCC80</color>
+    <color name="card_background_translucent">#CCFFFFFF</color>
+    <color name="placeholder_text">#FFBFB0C9</color>
+    <color name="login_background">#FFFAF8FC</color>
+    <color name="login_text">#FF3D2D47</color>
+    
 </resources>

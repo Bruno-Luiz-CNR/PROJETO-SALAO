@@ -8,5 +8,11 @@
     </string>
     <string name="open">Abrir menu</string>
     <string name="close">Fechar menu</string>
-
+    
+    <!-- New Strings for Refined Design -->
+    <string name="profile_picture">Foto de Perfil</string>
+    <string name="user_name_placeholder">Nome do Usuário</string>
+    <string name="email_placeholder">email@exemplo.com</string>
+    <string name="remove_user">Remover usuário</string>
+    
 </resources>

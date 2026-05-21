@@ -7,197 +7,336 @@
     android:layout_height="match_parent"
     android:background="@drawable/imgtelprin">
 
-    <!-- CARD INICIAL -->
+    <!-- CARD INICIAL - Initial Choice Menu -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardInicial"
-        android:layout_width="291dp"
-        android:layout_height="291dp"
+        android:layout_width="300dp"
+        android:layout_height="320dp"
         android:layout_gravity="center"
         android:background="@android:color/transparent"
         android:visibility="visible"
-        app:cardBackgroundColor="#26FFFFFF"
-        app:cardCornerRadius="20dp"
-        app:cardElevation="10dp">
+        app:cardBackgroundColor="#E6FFFFFF"
+        app:cardCornerRadius="@dimen/corner_radius_large"
+        app:cardElevation="@dimen/elevation_large">
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="300dp"
+            android:layout_height="match_parent"
             android:gravity="center"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
 
-            <Button
+            <!-- Logo/Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salão Beauty"
+                android:textSize="@dimen/text_size_headline_large"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="@dimen/spacing_xl" />
+
+            <!-- Access Button -->
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnAcessar"
-                android:layout_width="224dp"
-                android:layout_height="50dp"
-                android:backgroundTint="?attr/colorPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
                 android:text="Acessar"
-                android:textColor="?attr/colorOnPrimary"
-                android:textSize="18sp" />
+                android:textSize="@dimen/text_size_body_large"
+                android:textStyle="bold"
+                app:backgroundTint="@color/primary"
+                app:cornerRadius="@dimen/corner_radius_button"
+                android:textColor="@color/white"
+                android:layout_marginBottom="@dimen/spacing_md" />
 
-            <Button
+            <!-- Register Button -->
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnRegistrar"
-                android:layout_width="224dp"
-                android:layout_height="50dp"
-                android:layout_marginTop="12dp"
-                android:backgroundTint="?attr/colorPrimary"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
                 android:text="Registrar"
-                android:textColor="?attr/colorOnPrimary"
-                android:textSize="18sp" />
+                android:textSize="@dimen/text_size_body_large"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                app:strokeColor="@color/primary"
+                app:cornerRadius="@dimen/corner_radius_button" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- CARD LOGIN -->
+    <!-- CARD LOGIN - Login Form -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardLogin"
-        android:layout_width="238dp"
-        android:layout_height="238dp"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:background="@android:color/transparent"
-        android:elevation="10dp"
-        android:padding="10dp"
+        android:elevation="@dimen/elevation_large"
+        android:padding="@dimen/spacing_md"
         android:visibility="gone"
-        app:cardBackgroundColor="#26FFFFFF"
-        app:cardCornerRadius="20dp"
-        app:cardElevation="10dp">
+        app:cardBackgroundColor="#E6FFFFFF"
+        app:cardCornerRadius="@dimen/corner_radius_large"
+        app:cardElevation="@dimen/elevation_large">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
+            android:layout_marginTop="@dimen/spacing_lg"
             android:gravity="center"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
 
-            <EditText
-                android:id="@+id/textlogin"
-                style="@style/EditTextCard"
-                android:layout_width="200dp"
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
-                android:hint="Telefone"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:text="Bem-vinda!"
+                android:textSize="@dimen/text_size_headline_medium"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="@dimen/spacing_lg" />
 
-            <EditText
-                android:id="@+id/textSenha"
-                style="@style/EditTextCard"
-                android:layout_width="200dp"
+            <!-- Email Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:layout_marginBottom="@dimen/spacing_md"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_dialog_email"
+                app:startIconTint="@color/primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textlogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:inputType="textEmailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Password Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Senha"
-                android:inputType="textPassword"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:layout_marginBottom="@dimen/spacing_lg"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_lock_lock"
+                app:startIconTint="@color/primary"
+                app:endIconMode="password_toggle">
 
-            <Button
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textSenha"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Login Button -->
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnEntrar"
-                android:layout_width="200dp"
-                android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:layout_marginTop="12dp"
-                android:backgroundTint="?attr/colorPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginBottom="@dimen/spacing_md"
                 android:text="Entrar"
-                android:textColor="?attr/colorOnPrimary"
-                android:textSize="18sp" />
+                android:textSize="@dimen/text_size_body_large"
+                android:textStyle="bold"
+                app:backgroundTint="@color/primary"
+                app:cornerRadius="@dimen/corner_radius_button"
+                android:textColor="@color/white" />
 
+            <!-- Google Sign-In Button -->
             <com.google.android.gms.common.SignInButton
                 android:id="@+id/btnGoogle"
-                android:layout_width="154dp"
-                android:layout_height="55dp"
-                android:layout_gravity="center"
-                android:layout_marginTop="10dp"
-                app:layout_constraintBottom_toBottomOf="@+id/view7"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/btnEntrar"
-                tools:ignore="MissingConstraints" />
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginBottom="@dimen/spacing_lg" />
 
+            <!-- Forgot Password Link -->
             <TextView
                 android:id="@+id/textResetSenha"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
                 android:gravity="center"
                 android:text="Esqueci minha senha"
-                android:textColor="?attr/colorOnSurface" />
+                android:textColor="@color/primary"
+                android:textSize="@dimen/text_size_body_medium"
+                android:textStyle="bold" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- CARD REGISTRO -->
+    <!-- CARD REGISTRO - Registration Form -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardRegistro"
-        android:layout_width="238dp"
-        android:layout_height="400dp"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:background="@android:color/transparent"
-        android:elevation="8dp"
-        android:padding="16dp"
+        android:elevation="@dimen/elevation_large"
+        android:padding="@dimen/spacing_md"
         android:visibility="gone"
-        app:cardBackgroundColor="#26FFFFFF"
-        app:cardCornerRadius="20dp"
-        app:cardElevation="10dp">
+        app:cardBackgroundColor="#E6FFFFFF"
+        app:cardCornerRadius="@dimen/corner_radius_large"
+        app:cardElevation="@dimen/elevation_large">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
 
-            <EditText
-                android:id="@+id/textInputTelefone"
-                style="@style/EditTextCard"
+            <!-- Title -->
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
+                android:text="Criar Conta"
+                android:gravity="center"
+                android:textSize="@dimen/text_size_headline_medium"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="@dimen/spacing_lg" />
+
+            <!-- Phone Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:hint="Telefone"
-                android:maxLength="11"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:layout_marginBottom="@dimen/spacing_md"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_menu_call"
+                app:startIconTint="@color/primary">
 
-            <EditText
-                android:id="@+id/textInpCadNomeEmpresa"
-                style="@style/EditTextCard"
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textInputTelefone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:maxLength="11"
+                    android:inputType="phone"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Company Name Input -->
+            <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
                 android:hint="Nome da Empresa"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface"
-                tools:ignore="DuplicateIds" />
+                android:layout_marginBottom="@dimen/spacing_md"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_menu_edit"
+                app:startIconTint="@color/primary">
 
-            <EditText
-                android:id="@+id/textInpEmail"
-                style="@style/EditTextCard"
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textInpCadNomeEmpresa"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:inputType="text"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Email Input -->
+            <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
                 android:hint="E-mail"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:layout_marginBottom="@dimen/spacing_md"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_dialog_email"
+                app:startIconTint="@color/primary">
 
-            <EditText
-                android:id="@+id/txtCadNome"
-                style="@style/EditTextCard"
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textInpEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:inputType="textEmailAddress"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Name Input -->
+            <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
                 android:hint="Nome"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:layout_marginBottom="@dimen/spacing_md"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_menu_info_details"
+                app:startIconTint="@color/primary">
 
-            <EditText
-                android:id="@+id/textInputSenha"
-                style="@style/EditTextCard"
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txtCadNome"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:inputType="textPersonName"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Password Input -->
+            <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
                 android:hint="Senha"
-                android:inputType="textPassword"
-                android:textColor="?attr/colorOnSurface"
-                android:textColorHint="?attr/colorOnSurface" />
+                android:layout_marginBottom="@dimen/spacing_lg"
+                style="@style/Widget.Salao.TextInputLayout"
+                app:startIconDrawable="@android:drawable/ic_lock_lock"
+                app:startIconTint="@color/primary"
+                app:endIconMode="password_toggle">
 
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/textInputSenha"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:inputType="textPassword"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Buttons Container -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:spacing="@dimen/spacing_md">
+
+                <!-- Register Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRegistrarUsuario"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_weight="1"
+                    android:text="Registrar"
+                    android:textSize="@dimen/text_size_body_large"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/primary"
+                    app:cornerRadius="@dimen/corner_radius_button"
+                    android:textColor="@color/white"
+                    android:layout_marginEnd="@dimen/spacing_sm" />
+
+                <!-- Back Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVoltarRegistro"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_weight="0.7"
+                    android:text="Voltar"
+                    android:textSize="@dimen/text_size_body_medium"
+                    android:textColor="@color/primary"
+                    app:strokeColor="@color/primary"
+                    app:cornerRadius="@dimen/corner_radius_button"
+                    android:layout_marginStart="@dimen/spacing_sm" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</FrameLayout>
                 android:orientation="horizontal">
 
                 <Button

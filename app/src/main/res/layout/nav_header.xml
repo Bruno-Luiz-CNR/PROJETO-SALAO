@@ -3,38 +3,47 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="#A47971"
+    android:background="@color/primary"
     android:fitsSystemWindows="true"
     android:gravity="bottom"
     android:orientation="vertical"
-    android:paddingTop="24dp"
-    android:paddingStart="32dp">
+    android:paddingTop="@dimen/spacing_xl"
+    android:paddingStart="@dimen/spacing_xl"
+    android:paddingEnd="@dimen/spacing_lg"
+    android:paddingBottom="@dimen/spacing_lg">
+
+    <!-- Profile Picture -->
     <com.google.android.material.imageview.ShapeableImageView
-    android:id="@+id/imgPerfilNav"
-    android:layout_width="100dp"
-    android:layout_height="100dp"
+        android:id="@+id/imgPerfilNav"
+        android:layout_width="@dimen/avatar_size_large"
+        android:layout_height="@dimen/avatar_size_large"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_usuario_placeholder"
+        android:contentDescription="@string/profile_picture"
+        app:shapeAppearanceOverlay="@style/Circular"
+        app:strokeColor="@color/white"
+        app:strokeWidth="@dimen/avatar_border_width"
+        android:layout_marginBottom="@dimen/spacing_md" />
 
-    android:scaleType="centerCrop"
-    android:src="@drawable/ic_usuario_placeholder"
-    app:shapeAppearanceOverlay="@style/Circular"
-    app:strokeColor="@android:color/white"
-    app:strokeWidth="2dp" />
-
+    <!-- User Name -->
     <TextView
         android:id="@+id/txtNomeUsuarioNav"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Nome do Usuário"
-        android:textColor="@android:color/white"
-        android:textSize="18sp"
-        android:textStyle="bold" />
+        android:text="@string/user_name_placeholder"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_size_title_large"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/spacing_xs" />
 
+    <!-- User Email -->
     <TextView
         android:id="@+id/txtEmailUsuarioNav"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="email@exemplo.com"
-        android:textColor="@android:color/white"
-        android:textSize="14sp" />
+        android:text="@string/email_placeholder"
+        android:textColor="@color/accent_light"
+        android:textSize="@dimen/text_size_body_medium"
+        android:alpha="0.9" />
 
 </LinearLayout>

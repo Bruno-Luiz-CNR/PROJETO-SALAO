@@ -16,9 +16,10 @@
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="?attr/colorPrimary"
-            android:elevation="4dp"
-            app:titleTextColor="@android:color/white" />
+            android:background="@color/primary"
+            android:elevation="@dimen/elevation_default"
+            app:titleTextColor="@color/white"
+            app:navigationIconTint="@color/white" />
 
         <FrameLayout
             android:id="@+id/fragment_container"
@@ -33,15 +34,16 @@
         android:layout_height="match_parent"
         android:layout_gravity="start"
         android:fitsSystemWindows="true"
+        android:background="@color/white"
         app:headerLayout="@layout/nav_header"
         app:menu="@menu/menu_drawer"
-        app:itemIconTint="@color/on_surface"
-        app:itemTextColor="@color/on_surface"
-        app:itemIconSize="24dp"
-        app:itemIconPadding="16dp"
-        app:itemHorizontalPadding="16dp"
-        app:itemShapeFillColor="@color/surface"
+        app:itemIconTint="@color/text_primary"
+        app:itemTextColor="@color/text_primary"
+        app:itemIconSize="@dimen/icon_size_default"
+        app:itemIconPadding="@dimen/spacing_lg"
+        app:itemHorizontalPadding="@dimen/spacing_lg"
+        app:itemShapeFillColor="@color/accent_light"
         app:itemShapeAppearanceOverlay="@style/ShapeAppearance.Material3.NavigationDrawer.Item"
-        android:padding="8dp"/>
+        android:padding="@dimen/spacing_sm" />
 
 </androidx.drawerlayout.widget.DrawerLayout>

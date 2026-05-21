@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Hair scissors icon for beauty salon -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M9.17,6.75c0.68,-1.35 2.33,-2.15 4.14,-2.15 1.81,0 3.46,0.8 4.14,2.15 0.68,1.35 0.34,3.01 -0.85,3.99L18,12.5c1.19,0.98 1.53,2.64 0.85,3.99 -0.68,1.35 -2.33,2.15 -4.14,2.15 -1.81,0 -3.46,-0.8 -4.14,-2.15 -0.68,-1.35 -0.34,-3.01 0.85,-3.99L6.17,9.74c-1.19,-0.98 -1.53,-2.64 -0.85,-3.99z" />
+
+</vector>
